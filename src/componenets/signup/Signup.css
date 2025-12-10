@@ -1,0 +1,27 @@
+.signup {
+    width: 100%;
+    height: 100vh;
+}
+
+.column {
+    height: 100vh;
+}
+
+.signup-heading {
+    font-size: 100px;
+    color: rgba(240, 0, 0, 0.87);
+    opacity: 0.8;
+}
+
+
+
+.btn-signup {
+    background-color: rgba(240, 0, 0, 0.87);
+    color: white;
+    outline: none;
+    border: none;
+}
+
+.input-signup {
+    outline: none;
+}
